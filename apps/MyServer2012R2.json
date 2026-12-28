@@ -1,7 +1,7 @@
 {
     "displayname" : "My Server",
     "productType" : "app",
-    "publisherName" : "Microsoft ",
+    "publisherName" : "Microsoft Corporation",
     "fileType" : ".appx",
     "category" : "",
     "imgUrl" : "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/MyServer2012R2.png",

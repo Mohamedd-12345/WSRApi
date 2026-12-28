@@ -1,7 +1,7 @@
 {
     "displayname" : "Microsoft Minesweeper",
     "productType" : "game",
-    "publisherName" : "Microsoft Corp.",
+    "publisherName" : "Microsoft Corporation",
     "fileType" : ".appx",
     "category" : "puzzle",
     "imgUrl" : "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/msMinesweeper.png",
