@@ -1,6 +1,7 @@
 {
     "name": "migbrunluz",
     "apps": [
+        "accuWeatherRetiled",
         "financeRetiled",
         "food&DrinkRetiled",
         "healthAndFitnessRetiled",
@@ -9,6 +10,6 @@
         "sportsRetiled",
         "twitterBlueTweety",
         "weatherRetiled",
-        "xboxGamesApp Retiled"
+        "xboxGamesAppRetiled"
     ]
 }

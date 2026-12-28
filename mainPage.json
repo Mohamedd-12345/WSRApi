@@ -2,7 +2,7 @@
     "featuredApps" : {
         "appNames": [
             "weatherRetiled",
-            "newsRetiled",
+            "T-Video",
             "freshPaint",
             "cutTheRope",
             "twitterBlueTweety",
@@ -13,15 +13,15 @@
         "appNames" : [
             "myTube",
             "adobePhotoshop",
-            "openTracks",
+            "T-Notes",
             "networkSpeedTest",
             "kindle",
-            "financeRetiled"
+            "accuWeatherRetiled"
         ]
     },
     "topGames" : {
         "appNames" : [
-            "angryBirdsSpace",
+            "cutTheRope2",
             "msMinesweeper",
             "cutTheRope",
             "whereismyWhater",
