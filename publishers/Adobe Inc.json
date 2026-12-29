@@ -1,6 +1,7 @@
 {
     "name": "Adobe Inc",
     "apps": [
-        "adobePhotoshop"
+        "adobePhotoshop",
+        "adobeReader"
     ]
 }
