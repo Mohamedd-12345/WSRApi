@@ -44,19 +44,48 @@
         ]
     },
     "spotLightApps2" : {
-            "imgUrls" : [
+        "imgUrls" : [
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/xboxapp.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/VK.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/TVideo.png",
-            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/crossyRoad.png"
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/Sports.png"
+        ]
+        ,
+        "appNames" : [
+            "XboxApp",
+            "VK",
+            "T-Video",
+            "sportsRetiled"
         ]
     },
     "spotLightApps3" : {
-            "imgUrls" : [
+        "imgUrls" : [
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/kindle.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/MyServer2012R2.png",
-            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/TVideo.png",
-            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/crossyRoad.png"
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/ABStarWars.png",
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/TNotes.png"
+        ]
+        ,
+        "appNames" : [
+            "kindle",
+            "MyServer2012R2",
+            "angryBirdsStarWars",
+            "T-Notes"
+        ]
+    },
+    "spotLightApps4" : {
+        "imgUrls" : [
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/fruitNinja.png",
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/huluPlus.png",
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/travel.png",
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/raymanfiestarun.png"
+        ]
+        ,
+        "appNames" : [
+            "fruitNinja",
+            "huluPlus",
+            "travelRetiled",
+            "raymanFiestaRun"
         ]
     }
 }
