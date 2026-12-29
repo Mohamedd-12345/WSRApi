@@ -35,6 +35,12 @@
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/CutTheRope.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/twitter.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/crossyRoad.png"
+        ],
+        "appNames" : [
+            "freshPaint",
+            "cutTheRope",
+            "twitterBlueTweety",
+            "crossyRoad"
         ]
     },
     "spotLightApps2" : {
