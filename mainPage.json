@@ -44,6 +44,14 @@
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/TVideo.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/crossyRoad.png"
         ]
+    },
+    "spotLightApps3" : {
+            "imgUrls" : [
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/kindle.png",
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/MyServer2012R2.png",
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/TVideo.png",
+            "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/crossyRoad.png"
+        ]
     }
 }
 
