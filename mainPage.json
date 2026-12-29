@@ -28,6 +28,14 @@
             "fruitNinja",
             "raymanJungleRun"
         ]
+    },
+    "spotLightApps" : {
+        "appNames" : [
+            "freshPaint",
+            "cutTheRope",
+            "twitterBlueTweety",
+            "crossyRoad"
+        ]
     }
 }
 
