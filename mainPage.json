@@ -30,13 +30,13 @@
         ]
     },
     "spotLightApps" : {
-        "imgUrls1" : [
+        "imgUrls" : [
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/freshPaint.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/CutTheRope.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/twitter.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/crossyRoad.png"
         ],
-        "appNames1" : [
+        "appNames" : [
             "freshPaint",
             "cutTheRope",
             "twitterBlueTweety",
@@ -44,14 +44,14 @@
         ]
     },
     "spotLightApps2" : {
-        "imgUrls2" : [
+        "imgUrls" : [
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/xboxapp.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/VK.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/TVideo.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/Sports.png"
         ]
         ,
-        "appNames2" : [
+        "appNames" : [
             "XboxApp",
             "VK",
             "T-Video",
@@ -59,14 +59,14 @@
         ]
     },
     "spotLightApps3" : {
-        "imgUrls3" : [
+        "imgUrls" : [
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/kindle.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/MyServer2012R2.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/ABStarWars.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/TNotes.png"
         ]
         ,
-        "appNames3" : [
+        "appNames" : [
             "kindle",
             "MyServer2012R2",
             "angryBirdsStarWars",
@@ -74,7 +74,7 @@
         ]
     },
     "spotLightApps4" : {
-        "imgUrls4" : [
+        "imgUrls" : [
             "",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/fruitNinja.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/huluPlus.png",
@@ -82,7 +82,7 @@
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/raymanfiestarun.png"
         ]
         ,
-        "appNames4" : [
+        "appNames" : [
             "",
             "fruitNinja",
             "huluPlus",
