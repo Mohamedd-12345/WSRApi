@@ -75,7 +75,6 @@
     },
     "spotLightApps4" : {
         "imgUrls" : [
-            "",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/fruitNinja.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/huluPlus.png",
             "https://raw.githubusercontent.com/Mohamedd-12345/WSRApi/main/images/travel.png",
@@ -83,7 +82,6 @@
         ]
         ,
         "appNames" : [
-            "",
             "fruitNinja",
             "huluPlus",
             "travelRetiled",
